@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="516" viewBox="0 0 920 516">
+<rect width="100%" height="100%" fill="#f4f1e6"/>
+<text x="28" y="40" font-family="Georgia,serif" font-size="24" fill="#173f3a">ARA 924 — Saúde de Precisão · forest plot</text>
+<text x="28" y="64" font-family="monospace" font-size="13" fill="#7a2e22">ESTUDOS FICTÍCIOS/SINTÉTICOS DE DEMONSTRAÇÃO — sem diagnóstico nem recomendação médica</text>
+<text x="28" y="90" font-family="monospace" font-size="12" fill="#43514d">estudo</text>
+<text x="688" y="90" font-family="monospace" font-size="12" fill="#43514d">RR (IC 95%) · peso</text>
+<line x1="210.0" y1="94" x2="210.0" y2="416" stroke="#d8d2bd" stroke-width="1"/>
+<text x="210.0" y="438" text-anchor="middle" font-family="monospace" font-size="12" fill="#43514d">0.25</text>
+<line x1="325.0" y1="94" x2="325.0" y2="416" stroke="#d8d2bd" stroke-width="1"/>
+<text x="325.0" y="438" text-anchor="middle" font-family="monospace" font-size="12" fill="#43514d">0.5</text>
+<line x1="440.0" y1="94" x2="440.0" y2="416" stroke="#7a2e22" stroke-width="2"/>
+<text x="440.0" y="438" text-anchor="middle" font-family="monospace" font-size="12" fill="#43514d">1</text>
+<line x1="555.0" y1="94" x2="555.0" y2="416" stroke="#d8d2bd" stroke-width="1"/>
+<text x="555.0" y="438" text-anchor="middle" font-family="monospace" font-size="12" fill="#43514d">2</text>
+<line x1="670.0" y1="94" x2="670.0" y2="416" stroke="#d8d2bd" stroke-width="1"/>
+<text x="670.0" y="438" text-anchor="middle" font-family="monospace" font-size="12" fill="#43514d">4</text>
+<text x="440.0" y="458" text-anchor="middle" font-family="monospace" font-size="11" fill="#43514d">← menos eventos na intervenção · risco relativo (escala log) · mais eventos →</text>
+<text x="28" y="135" font-family="monospace" font-size="14" fill="#173f3a">Alfa-01</text>
+<text x="112" y="135" font-family="monospace" font-size="12" fill="#43514d">marcador+ 18/120 × 30/118</text>
+<line x1="265.2" y1="130" x2="439.8" y2="130" stroke="#1d7a6f" stroke-width="2.5"/>
+<line x1="265.2" y1="123" x2="265.2" y2="137" stroke="#1d7a6f" stroke-width="2.5"/>
+<line x1="439.8" y1="123" x2="439.8" y2="137" stroke="#1d7a6f" stroke-width="2.5"/>
+<rect x="344.4" y="122.0" width="16.0" height="16.0" fill="#1d7a6f"/>
+<text x="688" y="135" font-family="monospace" font-size="13" fill="#173f3a">0.59 (0.35–1.00) · 16.4%</text>
+<text x="28" y="179" font-family="monospace" font-size="14" fill="#173f3a">Alfa-02</text>
+<text x="112" y="179" font-family="monospace" font-size="12" fill="#43514d">marcador+ 25/200 × 41/195</text>
+<line x1="278.0" y1="174" x2="429.5" y2="174" stroke="#1d7a6f" stroke-width="2.5"/>
+<line x1="278.0" y1="167" x2="278.0" y2="181" stroke="#1d7a6f" stroke-width="2.5"/>
+<line x1="429.5" y1="167" x2="429.5" y2="181" stroke="#1d7a6f" stroke-width="2.5"/>
+<rect x="345.0" y="165.2" width="17.5" height="17.5" fill="#1d7a6f"/>
+<text x="688" y="179" font-family="monospace" font-size="13" fill="#173f3a">0.59 (0.38–0.94) · 19.1%</text>
+<text x="28" y="223" font-family="monospace" font-size="14" fill="#173f3a">Alfa-03</text>
+<text x="112" y="223" font-family="monospace" font-size="12" fill="#43514d">marcador+ 8/90 × 19/88</text>
+<line x1="210.0" y1="218" x2="420.8" y2="218" stroke="#1d7a6f" stroke-width="2.5"/>
+<line x1="210.0" y1="211" x2="210.0" y2="225" stroke="#1d7a6f" stroke-width="2.5"/>
+<line x1="420.8" y1="211" x2="420.8" y2="225" stroke="#1d7a6f" stroke-width="2.5"/>
+<rect x="286.5" y="211.8" width="12.4" height="12.4" fill="#1d7a6f"/>
+<text x="688" y="223" font-family="monospace" font-size="13" fill="#173f3a">0.41 (0.19–0.89) · 9.9%</text>
+<text x="28" y="267" font-family="monospace" font-size="14" fill="#173f3a">Beta-01</text>
+<text x="112" y="267" font-family="monospace" font-size="12" fill="#43514d">marcador- 34/180 × 38/175</text>
+<line x1="348.3" y1="262" x2="485.4" y2="262" stroke="#b07d2b" stroke-width="2.5"/>
+<line x1="348.3" y1="255" x2="348.3" y2="269" stroke="#b07d2b" stroke-width="2.5"/>
+<line x1="485.4" y1="255" x2="485.4" y2="269" stroke="#b07d2b" stroke-width="2.5"/>
+<rect x="407.6" y="252.7" width="18.5" height="18.5" fill="#b07d2b"/>
+<text x="688" y="267" font-family="monospace" font-size="13" fill="#173f3a">0.87 (0.58–1.32) · 21.0%</text>
+<text x="28" y="311" font-family="monospace" font-size="14" fill="#173f3a">Beta-02</text>
+<text x="112" y="311" font-family="monospace" font-size="12" fill="#43514d">marcador- 28/150 × 30/148</text>
+<line x1="349.6" y1="306" x2="503.0" y2="306" stroke="#b07d2b" stroke-width="2.5"/>
+<line x1="349.6" y1="299" x2="349.6" y2="313" stroke="#b07d2b" stroke-width="2.5"/>
+<line x1="503.0" y1="299" x2="503.0" y2="313" stroke="#b07d2b" stroke-width="2.5"/>
+<rect x="417.6" y="297.3" width="17.4" height="17.4" fill="#b07d2b"/>
+<text x="688" y="311" font-family="monospace" font-size="13" fill="#173f3a">0.92 (0.58–1.46) · 18.9%</text>
+<text x="28" y="355" font-family="monospace" font-size="14" fill="#173f3a">Beta-03</text>
+<text x="112" y="355" font-family="monospace" font-size="12" fill="#43514d">marcador- 22/110 × 17/112</text>
+<line x1="390.3" y1="350" x2="581.3" y2="350" stroke="#b07d2b" stroke-width="2.5"/>
+<line x1="390.3" y1="343" x2="390.3" y2="357" stroke="#b07d2b" stroke-width="2.5"/>
+<line x1="581.3" y1="343" x2="581.3" y2="357" stroke="#b07d2b" stroke-width="2.5"/>
+<rect x="478.2" y="342.4" width="15.1" height="15.1" fill="#b07d2b"/>
+<text x="688" y="355" font-family="monospace" font-size="13" fill="#173f3a">1.32 (0.74–2.34) · 14.7%</text>
+<line x1="28" y1="372" x2="892" y2="372" stroke="#d8d2bd"/>
+<text x="28" y="399" font-family="monospace" font-size="14" font-weight="bold" fill="#173f3a">Combinado (DL)</text>
+<polygon points="347.1,394 393.9,381 440.7,394 393.9,407" fill="#173f3a"/>
+<text x="688" y="399" font-family="monospace" font-size="13" font-weight="bold" fill="#173f3a">0.76 (0.57–1.00)</text>
+<text x="28" y="500" font-family="monospace" font-size="12" fill="#43514d">Heterogeneidade: Q=9.00 (gl=5) · I²=44.4% · tau²=0.0541 · NNT combinado ≈ 19.1</text>
+</svg>
