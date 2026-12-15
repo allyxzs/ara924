@@ -1,0 +1,9 @@
+# Estudos FICTÍCIOS/SINTÉTICOS de demonstração do ARA 924 — não são dados reais.
+# Um "Composto Alfa" imaginário contra placebo, estratificado por marcador imaginário.
+nome,eventos_trat,total_trat,eventos_ctrl,total_ctrl,estrato
+Alfa-01,18,120,30,118,marcador+
+Alfa-02,25,200,41,195,marcador+
+Alfa-03,8,90,19,88,marcador+
+Beta-01,34,180,38,175,marcador-
+Beta-02,28,150,30,148,marcador-
+Beta-03,22,110,17,112,marcador-
